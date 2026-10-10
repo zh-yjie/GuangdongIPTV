@@ -1,0 +1,673 @@
+#EXTM3U name="直播所有频道"
+#EXTINF:0  group-title=全部频道 type=mpeg dlna_extras=mpeg_ps_pal, CCTV-1综合（高清）
+http://192.168.88.16:4022/udp/239.12.22.3:10001
+#EXTINF:0  group-title=全部频道 type=mpeg dlna_extras=mpeg_ps_pal, 广东卫视（高清）
+http://192.168.88.16:4022/udp/239.12.22.1:10001
+#EXTINF:0  group-title=全部频道 type=mpeg dlna_extras=mpeg_ps_pal, 惠州一套（高清）
+http://192.168.88.16:4022/udp/239.12.38.203:10001
+#EXTINF:0  group-title=全部频道 type=mpeg dlna_extras=mpeg_ps_pal, 惠州二套（高清）
+http://192.168.88.16:4022/udp/239.12.38.204:10001
+#EXTINF:0  group-title=全部频道 type=mpeg dlna_extras=mpeg_ps_pal, 惠东台（高清）
+http://192.168.88.16:4022/udp/239.12.38.209:10001
+#EXTINF:0  group-title=全部频道 type=mpeg dlna_extras=mpeg_ps_pal, 优购物
+http://192.168.88.16:4022/udp/239.12.21.53:10001
+#EXTINF:0  group-title=全部频道 type=mpeg dlna_extras=mpeg_ps_pal, 央广购物（高清）
+http://192.168.88.16:4022/udp/239.12.22.116:10001
+#EXTINF:0  group-title=全部频道 type=mpeg dlna_extras=mpeg_ps_pal, 翡翠台
+http://192.168.88.16:4022/udp/239.12.22.121:10001
+#EXTINF:0  group-title=全部频道 type=mpeg dlna_extras=mpeg_ps_pal, 明珠台
+http://192.168.88.16:4022/udp/239.12.22.122:10001
+#EXTINF:0  group-title=全部频道 type=mpeg dlna_extras=mpeg_ps_pal, 凤凰中文
+http://192.168.88.16:4022/udp/239.12.21.65:10001
+#EXTINF:0  group-title=全部频道 type=mpeg dlna_extras=mpeg_ps_pal, 澳亚卫视
+http://192.168.88.16:4022/udp/239.12.21.76:10001
+#EXTINF:0  group-title=全部频道 type=mpeg dlna_extras=mpeg_ps_pal, 澳视澳门（高清）
+http://192.168.88.16:4022/udp/239.12.22.76:10001
+#EXTINF:0  group-title=全部频道 type=mpeg dlna_extras=mpeg_ps_pal, 广东珠江（高清）
+http://192.168.88.16:4022/udp/239.12.22.84:10001
+#EXTINF:0  group-title=全部频道 type=mpeg dlna_extras=mpeg_ps_pal, CCTV-2财经（高清）
+http://192.168.88.16:4022/udp/239.12.22.27:10001
+#EXTINF:0  group-title=全部频道 type=mpeg dlna_extras=mpeg_ps_pal, CCTV-3综艺（高清）
+http://192.168.88.16:4022/udp/239.12.22.5:10001
+#EXTINF:0  group-title=全部频道 type=mpeg dlna_extras=mpeg_ps_pal, CCTV-4国际（高清）
+http://192.168.88.16:4022/udp/239.12.22.104:10001
+#EXTINF:0  group-title=全部频道 type=mpeg dlna_extras=mpeg_ps_pal, CCTV-5体育（高清）
+http://192.168.88.16:4022/udp/239.12.22.6:10001
+#EXTINF:0  group-title=全部频道 type=mpeg dlna_extras=mpeg_ps_pal, CCTV-6电影（高清）
+http://192.168.88.16:4022/udp/239.12.22.7:10001
+#EXTINF:0  group-title=全部频道 type=mpeg dlna_extras=mpeg_ps_pal, CCTV-7国防军事（高清）
+http://192.168.88.16:4022/udp/239.12.22.28:10001
+#EXTINF:0  group-title=全部频道 type=mpeg dlna_extras=mpeg_ps_pal, CCTV-8电视剧（高清）
+http://192.168.88.16:4022/udp/239.12.22.8:10001
+#EXTINF:0  group-title=全部频道 type=mpeg dlna_extras=mpeg_ps_pal, CCTV-9纪录（高清）
+http://192.168.88.16:4022/udp/239.12.22.29:10001
+#EXTINF:0  group-title=全部频道 type=mpeg dlna_extras=mpeg_ps_pal, CCTV-10科教（高清）
+http://192.168.88.16:4022/udp/239.12.22.30:10001
+#EXTINF:0  group-title=全部频道 type=mpeg dlna_extras=mpeg_ps_pal, CCTV-11戏曲（高清）
+http://192.168.88.16:4022/udp/239.12.22.102:10001
+#EXTINF:0  group-title=全部频道 type=mpeg dlna_extras=mpeg_ps_pal, CCTV-12社会（高清）
+http://192.168.88.16:4022/udp/239.12.22.31:10001
+#EXTINF:0  group-title=全部频道 type=mpeg dlna_extras=mpeg_ps_pal, CCTV-13新闻（高清）
+http://192.168.88.16:4022/udp/239.12.22.114:10001
+#EXTINF:0  group-title=全部频道 type=mpeg dlna_extras=mpeg_ps_pal, CCTV-14少儿（高清）
+http://192.168.88.16:4022/udp/239.12.22.32:10001
+#EXTINF:0  group-title=全部频道 type=mpeg dlna_extras=mpeg_ps_pal, CCTV-15音乐（高清）
+http://192.168.88.16:4022/udp/239.12.22.103:10001
+#EXTINF:0  group-title=全部频道 type=mpeg dlna_extras=mpeg_ps_pal, CCTV-17农业农村（高清）
+http://192.168.88.16:4022/udp/239.12.22.101:10001
+#EXTINF:0  group-title=全部频道 type=mpeg dlna_extras=mpeg_ps_pal, CCTV-5+（高清）
+http://192.168.88.16:4022/udp/239.12.22.4:10001
+#EXTINF:0  group-title=全部频道 type=mpeg dlna_extras=mpeg_ps_pal, 天天购物
+http://192.168.88.16:4022/udp/239.13.38.41:10001
+#EXTINF:0  group-title=全部频道 type=mpeg dlna_extras=mpeg_ps_pal, 南方购物（高清）
+http://192.168.88.16:4022/udp/239.12.22.93:10001
+#EXTINF:0  group-title=全部频道 type=mpeg dlna_extras=mpeg_ps_pal, 广东体育（高清）
+http://192.168.88.16:4022/udp/239.12.22.47:10001
+#EXTINF:0  group-title=全部频道 type=mpeg dlna_extras=mpeg_ps_pal, 经济科教（高清）
+http://192.168.88.16:4022/udp/239.12.22.2:10001
+#EXTINF:0  group-title=全部频道 type=mpeg dlna_extras=mpeg_ps_pal, 深圳卫视（高清）
+http://192.168.88.16:4022/udp/239.12.22.9:10001
+#EXTINF:0  group-title=全部频道 type=mpeg dlna_extras=mpeg_ps_pal, 江苏卫视（高清）
+http://192.168.88.16:4022/udp/239.12.22.16:10001
+#EXTINF:0  group-title=全部频道 type=mpeg dlna_extras=mpeg_ps_pal, 安徽卫视（高清）
+http://192.168.88.16:4022/udp/239.12.22.21:10001
+#EXTINF:0  group-title=全部频道 type=mpeg dlna_extras=mpeg_ps_pal, 浙江卫视（高清）
+http://192.168.88.16:4022/udp/239.12.22.15:10001
+#EXTINF:0  group-title=全部频道 type=mpeg dlna_extras=mpeg_ps_pal, 天津卫视（高清）
+http://192.168.88.16:4022/udp/239.12.22.18:10001
+#EXTINF:0  group-title=全部频道 type=mpeg dlna_extras=mpeg_ps_pal, 辽宁卫视（高清）
+http://192.168.88.16:4022/udp/239.12.22.22:10001
+#EXTINF:0  group-title=全部频道 type=mpeg dlna_extras=mpeg_ps_pal, 湖南卫视（高清）
+http://192.168.88.16:4022/udp/239.12.22.14:10001
+#EXTINF:0  group-title=全部频道 type=mpeg dlna_extras=mpeg_ps_pal, 北京卫视（高清）
+http://192.168.88.16:4022/udp/239.12.22.13:10001
+#EXTINF:0  group-title=全部频道 type=mpeg dlna_extras=mpeg_ps_pal, 东方卫视（高清）
+http://192.168.88.16:4022/udp/239.12.22.12:10001
+#EXTINF:0  group-title=全部频道 type=mpeg dlna_extras=mpeg_ps_pal, 江西卫视（高清）
+http://192.168.88.16:4022/udp/239.12.22.67:10001
+#EXTINF:0  group-title=全部频道 type=mpeg dlna_extras=mpeg_ps_pal, 吉林卫视（高清）
+http://192.168.88.16:4022/udp/239.12.22.87:10001
+#EXTINF:0  group-title=全部频道 type=mpeg dlna_extras=mpeg_ps_pal, 重温经典（高清）
+http://192.168.88.16:4022/udp/239.12.22.148:10001
+#EXTINF:0  group-title=全部频道 type=mpeg dlna_extras=mpeg_ps_pal, 四川卫视（高清）
+http://192.168.88.16:4022/udp/239.12.22.24:10001
+#EXTINF:0  group-title=全部频道 type=mpeg dlna_extras=mpeg_ps_pal, 内蒙古卫视
+http://192.168.88.16:4022/udp/239.12.21.55:10001
+#EXTINF:0  group-title=全部频道 type=mpeg dlna_extras=mpeg_ps_pal, 优漫卡通
+http://192.168.88.16:4022/udp/239.12.21.60:10001
+#EXTINF:0  group-title=全部频道 type=mpeg dlna_extras=mpeg_ps_pal, 陕西卫视（高清）
+http://192.168.88.16:4022/udp/239.12.22.120:10001
+#EXTINF:0  group-title=全部频道 type=mpeg dlna_extras=mpeg_ps_pal, 湖北卫视（高清）
+http://192.168.88.16:4022/udp/239.12.22.20:10001
+#EXTINF:0  group-title=全部频道 type=mpeg dlna_extras=mpeg_ps_pal, 黑龙江卫视（高清）
+http://192.168.88.16:4022/udp/239.12.22.17:10001
+#EXTINF:0  group-title=全部频道 type=mpeg dlna_extras=mpeg_ps_pal, 重庆卫视（高清）
+http://192.168.88.16:4022/udp/239.12.22.25:10001
+#EXTINF:0  group-title=全部频道 type=mpeg dlna_extras=mpeg_ps_pal, 青海卫视
+http://192.168.88.16:4022/udp/239.12.21.57:10001
+#EXTINF:0  group-title=全部频道 type=mpeg dlna_extras=mpeg_ps_pal, 广西卫视（高清）
+http://192.168.88.16:4022/udp/239.12.22.99:10001
+#EXTINF:0  group-title=全部频道 type=mpeg dlna_extras=mpeg_ps_pal, 贵州卫视（高清）
+http://192.168.88.16:4022/udp/239.12.22.23:10001
+#EXTINF:0  group-title=全部频道 type=mpeg dlna_extras=mpeg_ps_pal, 卡酷少儿（高清）
+http://192.168.88.16:4022/udp/239.12.22.149:10001
+#EXTINF:0  group-title=全部频道 type=mpeg dlna_extras=mpeg_ps_pal, 东南卫视（高清）
+http://192.168.88.16:4022/udp/239.12.22.57:10001
+#EXTINF:0  group-title=全部频道 type=mpeg dlna_extras=mpeg_ps_pal, 河北卫视（高清）
+http://192.168.88.16:4022/udp/239.12.22.26:10001
+#EXTINF:0  group-title=全部频道 type=mpeg dlna_extras=mpeg_ps_pal, 北京纪实科教(高清)
+http://192.168.88.16:4022/udp/239.12.22.100:10001
+#EXTINF:0  group-title=全部频道 type=mpeg dlna_extras=mpeg_ps_pal, 金鹰卡通（高清）
+http://192.168.88.16:4022/udp/239.12.22.117:10001
+#EXTINF:0  group-title=全部频道 type=mpeg dlna_extras=mpeg_ps_pal, CCTV-16奥林匹克（高清）
+http://192.168.88.16:4022/udp/239.12.22.124:10001
+#EXTINF:0  group-title=全部频道 type=mpeg dlna_extras=mpeg_ps_pal, 山东卫视（高清）
+http://192.168.88.16:4022/udp/239.12.22.19:10001
+#EXTINF:0  group-title=全部频道 type=mpeg dlna_extras=mpeg_ps_pal, 宜和购物高清
+http://192.168.88.16:4022/udp/239.12.22.92:10001
+#EXTINF:0  group-title=全部频道 type=mpeg dlna_extras=mpeg_ps_pal, 甘肃卫视（高清）
+http://192.168.88.16:4022/udp/239.12.22.146:10001
+#EXTINF:0  group-title=全部频道 type=mpeg dlna_extras=mpeg_ps_pal, 快乐购物高清
+http://192.168.88.16:4022/udp/239.12.22.80:10001
+#EXTINF:0  group-title=全部频道 type=mpeg dlna_extras=mpeg_ps_pal, 央广购物
+http://192.168.88.16:4022/udp/239.12.21.156:10001
+#EXTINF:0  group-title=全部频道 type=mpeg dlna_extras=mpeg_ps_pal, CCTV超高清（4K）
+http://192.168.88.16:4022/udp/239.12.22.66:10001
+#EXTINF:0  group-title=全部频道 type=mpeg dlna_extras=mpeg_ps_pal, 广东4K超高清
+http://192.168.88.16:4022/udp/239.12.22.65:10001
+#EXTINF:0  group-title=全部频道 type=mpeg dlna_extras=mpeg_ps_pal, 欢笑剧场(4K)
+http://192.168.88.16:4022/udp/239.12.22.108:10001
+#EXTINF:0  group-title=全部频道 type=mpeg dlna_extras=mpeg_ps_pal, CCTV-16奥林匹克（4K）
+http://192.168.88.16:4022/udp/239.12.22.125:10001
+#EXTINF:0  group-title=全部频道 type=mpeg dlna_extras=mpeg_ps_pal, CGTN
+http://192.168.88.16:4022/udp/239.12.21.21:10001
+#EXTINF:0  group-title=全部频道 type=mpeg dlna_extras=mpeg_ps_pal, 山西卫视
+http://192.168.88.16:4022/udp/239.12.21.50:10001
+#EXTINF:0  group-title=全部频道 type=mpeg dlna_extras=mpeg_ps_pal, 嘉佳卡通（高清）
+http://192.168.88.16:4022/udp/239.12.22.141:10001
+#EXTINF:0  group-title=全部频道 type=mpeg dlna_extras=mpeg_ps_pal, 广东新闻（高清）
+http://192.168.88.16:4022/udp/239.12.22.136:10001
+#EXTINF:0  group-title=全部频道 type=mpeg dlna_extras=mpeg_ps_pal, 广东民生（高清）
+http://192.168.88.16:4022/udp/239.12.22.137:10001
+#EXTINF:0  group-title=全部频道 type=mpeg dlna_extras=mpeg_ps_pal, 广东影视（高清）
+http://192.168.88.16:4022/udp/239.12.22.140:10001
+#EXTINF:0  group-title=全部频道 type=mpeg dlna_extras=mpeg_ps_pal, 广东少儿（高清）
+http://192.168.88.16:4022/udp/239.12.22.139:10001
+#EXTINF:0  group-title=全部频道 type=mpeg dlna_extras=mpeg_ps_pal, 岭南戏曲（高清）
+http://192.168.88.16:4022/udp/239.12.22.142:10001
+#EXTINF:0  group-title=全部频道 type=mpeg dlna_extras=mpeg_ps_pal, 大湾区卫视（高清）
+http://192.168.88.16:4022/udp/239.12.22.138:10001
+#EXTINF:0  group-title=全部频道 type=mpeg dlna_extras=mpeg_ps_pal, 新疆卫视
+http://192.168.88.16:4022/udp/239.12.21.43:10001
+#EXTINF:0  group-title=全部频道 type=mpeg dlna_extras=mpeg_ps_pal, 西藏卫视
+http://192.168.88.16:4022/udp/239.12.21.59:10001
+#EXTINF:0  group-title=全部频道 type=mpeg dlna_extras=mpeg_ps_pal, 兵团卫视
+http://192.168.88.16:4022/udp/239.12.21.46:10001
+#EXTINF:0  group-title=全部频道 type=mpeg dlna_extras=mpeg_ps_pal, 中国天气（高清）
+http://192.168.88.16:4022/udp/239.12.22.150:10001
+#EXTINF:0  group-title=全部频道 type=mpeg dlna_extras=mpeg_ps_pal, 中央教育-1
+http://192.168.88.16:4022/udp/239.12.21.19:10001
+#EXTINF:0  group-title=全部频道 type=mpeg dlna_extras=mpeg_ps_pal, 江苏卫视
+http://192.168.88.16:4022/udp/239.12.21.52:10001
+#EXTINF:0  group-title=全部频道 type=mpeg dlna_extras=mpeg_ps_pal, 浙江卫视
+http://192.168.88.16:4022/udp/239.12.21.51:10001
+#EXTINF:0  group-title=全部频道 type=mpeg dlna_extras=mpeg_ps_pal, 湖南卫视
+http://192.168.88.16:4022/udp/239.12.21.26:10001
+#EXTINF:0  group-title=全部频道 type=mpeg dlna_extras=mpeg_ps_pal, 云南卫视
+http://192.168.88.16:4022/udp/239.12.21.34:10001
+#EXTINF:0  group-title=全部频道 type=mpeg dlna_extras=mpeg_ps_pal, 河南卫视（高清）
+http://192.168.88.16:4022/udp/239.12.22.64:10001
+#EXTINF:0  group-title=全部频道 type=mpeg dlna_extras=mpeg_ps_pal, CHC影迷电影（高清特色）
+http://192.168.88.16:4022/udp/239.12.22.11:10001
+#EXTINF:0  group-title=全部频道 type=mpeg dlna_extras=mpeg_ps_pal, 新视觉（高清特色）
+http://192.168.88.16:4022/udp/239.12.22.33:10001
+#EXTINF:0  group-title=全部频道 type=mpeg dlna_extras=mpeg_ps_pal, CHC动作电影（高清特色）
+http://192.168.88.16:4022/udp/239.12.22.70:10001
+#EXTINF:0  group-title=全部频道 type=mpeg dlna_extras=mpeg_ps_pal, CHC家庭影院（高清特色）
+http://192.168.88.16:4022/udp/239.12.22.69:10001
+#EXTINF:0  group-title=全部频道 type=mpeg dlna_extras=mpeg_ps_pal, 都市剧场高清
+http://192.168.88.16:4022/udp/239.12.22.59:10001
+#EXTINF:0  group-title=全部频道 type=mpeg dlna_extras=mpeg_ps_pal, 游戏风云（高清特色）
+http://192.168.88.16:4022/udp/239.12.22.62:10001
+#EXTINF:0  group-title=全部频道 type=mpeg dlna_extras=mpeg_ps_pal, 东方财经（高清特色）
+http://192.168.88.16:4022/udp/239.12.22.143:10001
+#EXTINF:0  group-title=全部频道 type=mpeg dlna_extras=mpeg_ps_pal, 金色学堂（高清特色）
+http://192.168.88.16:4022/udp/239.12.22.144:10001
+#EXTINF:0  group-title=全部频道 type=mpeg dlna_extras=mpeg_ps_pal, 生活时尚高清
+http://192.168.88.16:4022/udp/239.12.22.58:10001
+#EXTINF:0  group-title=全部频道 type=mpeg dlna_extras=mpeg_ps_pal, 动漫秀场高清
+http://192.168.88.16:4022/udp/239.12.22.61:10001
+#EXTINF:0  group-title=全部频道 type=mpeg dlna_extras=mpeg_ps_pal, 魅力足球（高清特色）
+http://192.168.88.16:4022/udp/239.12.22.37:10001
+#EXTINF:0  group-title=全部频道 type=mpeg dlna_extras=mpeg_ps_pal, 劲爆体育（高清特色）
+http://192.168.88.16:4022/udp/239.12.22.34:10001
+#EXTINF:0  group-title=全部频道 type=mpeg dlna_extras=mpeg_ps_pal, 快乐垂钓（高清特色）
+http://192.168.88.16:4022/udp/239.12.22.35:10001
+#EXTINF:0  group-title=全部频道 type=mpeg dlna_extras=mpeg_ps_pal, 乐游（高清特色）
+http://192.168.88.16:4022/udp/239.12.22.36:10001
+#EXTINF:0  group-title=全部频道 type=mpeg dlna_extras=mpeg_ps_pal, 梨园（高清特色）
+http://192.168.88.16:4022/udp/239.12.22.133:10001
+#EXTINF:0  group-title=全部频道 type=mpeg dlna_extras=mpeg_ps_pal, 精彩影视（高清特色）
+http://192.168.88.16:4022/udp/239.12.22.82:10001
+#EXTINF:0  group-title=全部频道 type=mpeg dlna_extras=mpeg_ps_pal, 武术世界（高清特色）
+http://192.168.88.16:4022/udp/239.12.22.134:10001
+#EXTINF:0  group-title=全部频道 type=mpeg dlna_extras=mpeg_ps_pal, 中华美食（高清特色）
+http://192.168.88.16:4022/udp/239.12.22.115:10001
+#EXTINF:0  group-title=全部频道 type=mpeg dlna_extras=mpeg_ps_pal, 文物宝库（高清特色）
+http://192.168.88.16:4022/udp/239.12.22.135:10001
+#EXTINF:0  group-title=全部频道 type=mpeg dlna_extras=mpeg_ps_pal, CHC家庭影院（特色）
+http://192.168.88.16:4022/udp/239.12.21.115:10001
+#EXTINF:0  group-title=全部频道 type=mpeg dlna_extras=mpeg_ps_pal, 天元围棋（特色）
+http://192.168.88.16:4022/udp/239.12.21.111:10001
+#EXTINF:0  group-title=全部频道 type=mpeg dlna_extras=mpeg_ps_pal, CHC动作电影（特色）
+http://192.168.88.16:4022/udp/239.12.21.116:10001
+#EXTINF:0  group-title=全部频道 type=mpeg dlna_extras=mpeg_ps_pal, 新动漫（特色）
+http://192.168.88.16:4022/udp/239.12.21.114:10001
+#EXTINF:0  group-title=全部频道 type=mpeg dlna_extras=mpeg_ps_pal, 先锋乒羽（特色）
+http://192.168.88.16:4022/udp/239.12.21.117:10001
+#EXTINF:0  group-title=全部频道 type=mpeg dlna_extras=mpeg_ps_pal, 宁夏卫视
+http://192.168.88.16:4022/udp/239.12.21.56:10001
+#EXTINF:0  group-title=全部频道 type=mpeg dlna_extras=mpeg_ps_pal, 延边卫视
+http://192.168.88.16:4022/udp/239.12.21.157:10001
+#EXTINF:0  group-title=全部频道 type=mpeg dlna_extras=mpeg_ps_pal, 股市之声
+http://192.168.88.16:4022/udp/239.12.23.15:10001
+#EXTINF:0  group-title=全部频道 type=mpeg dlna_extras=mpeg_ps_pal, 南方生活广播
+http://192.168.88.16:4022/udp/239.12.23.16:10001
+#EXTINF:0  group-title=全部频道 type=mpeg dlna_extras=mpeg_ps_pal, 珠江之声
+http://192.168.88.16:4022/udp/239.12.23.19:10001
+#EXTINF:0  group-title=全部频道 type=mpeg dlna_extras=mpeg_ps_pal, 新闻频道
+http://192.168.88.16:4022/udp/239.12.23.11:10001
+#EXTINF:0  group-title=全部频道 type=mpeg dlna_extras=mpeg_ps_pal, 城市之声
+http://192.168.88.16:4022/udp/239.12.23.18:10001
+#EXTINF:0  group-title=全部频道 type=mpeg dlna_extras=mpeg_ps_pal, 珠江经济台
+http://192.168.88.16:4022/udp/239.12.23.14:10001
+#EXTINF:0  group-title=全部频道 type=mpeg dlna_extras=mpeg_ps_pal, 音乐之声
+http://192.168.88.16:4022/udp/239.12.23.12:10001
+#EXTINF:0  group-title=全部频道 type=mpeg dlna_extras=mpeg_ps_pal, 交通之声
+http://192.168.88.16:4022/udp/239.12.23.13:10001
+#EXTINF:0  group-title=全部频道 type=mpeg dlna_extras=mpeg_ps_pal, 惠州新闻综合台
+http://192.168.88.16:4022/udp/239.13.38.111:10001
+#EXTINF:0  group-title=全部频道 type=mpeg dlna_extras=mpeg_ps_pal, 惠州环保交通台
+http://192.168.88.16:4022/udp/239.13.38.112:10001
+#EXTINF:0  group-title=全部频道 type=mpeg dlna_extras=mpeg_ps_pal, 惠州音乐台
+http://192.168.88.16:4022/udp/239.13.38.113:10001
+#EXTINF:0  group-title=全部频道 type=mpeg dlna_extras=mpeg_ps_pal, G导视（高清）
+http://192.168.88.16:4022/udp/239.12.22.85:10001
+#EXTINF:0  group-title=4K高清 type=mpeg dlna_extras=mpeg_ps_pal, CCTV-1综合（高清）
+http://192.168.88.16:4022/udp/239.12.22.3:10001
+#EXTINF:0  group-title=4K高清 type=mpeg dlna_extras=mpeg_ps_pal, 广东卫视（高清）
+http://192.168.88.16:4022/udp/239.12.22.1:10001
+#EXTINF:0  group-title=4K高清 type=mpeg dlna_extras=mpeg_ps_pal, 惠州一套（高清）
+http://192.168.88.16:4022/udp/239.12.38.203:10001
+#EXTINF:0  group-title=4K高清 type=mpeg dlna_extras=mpeg_ps_pal, 惠州二套（高清）
+http://192.168.88.16:4022/udp/239.12.38.204:10001
+#EXTINF:0  group-title=4K高清 type=mpeg dlna_extras=mpeg_ps_pal, 惠东台（高清）
+http://192.168.88.16:4022/udp/239.12.38.209:10001
+#EXTINF:0  group-title=4K高清 type=mpeg dlna_extras=mpeg_ps_pal, 翡翠台
+http://192.168.88.16:4022/udp/239.12.22.121:10001
+#EXTINF:0  group-title=4K高清 type=mpeg dlna_extras=mpeg_ps_pal, 明珠台
+http://192.168.88.16:4022/udp/239.12.22.122:10001
+#EXTINF:0  group-title=4K高清 type=mpeg dlna_extras=mpeg_ps_pal, 澳视澳门（高清）
+http://192.168.88.16:4022/udp/239.12.22.76:10001
+#EXTINF:0  group-title=4K高清 type=mpeg dlna_extras=mpeg_ps_pal, 广东珠江（高清）
+http://192.168.88.16:4022/udp/239.12.22.84:10001
+#EXTINF:0  group-title=4K高清 type=mpeg dlna_extras=mpeg_ps_pal, CCTV-2财经（高清）
+http://192.168.88.16:4022/udp/239.12.22.27:10001
+#EXTINF:0  group-title=4K高清 type=mpeg dlna_extras=mpeg_ps_pal, CCTV-3综艺（高清）
+http://192.168.88.16:4022/udp/239.12.22.5:10001
+#EXTINF:0  group-title=4K高清 type=mpeg dlna_extras=mpeg_ps_pal, CCTV-4国际（高清）
+http://192.168.88.16:4022/udp/239.12.22.104:10001
+#EXTINF:0  group-title=4K高清 type=mpeg dlna_extras=mpeg_ps_pal, CCTV-5体育（高清）
+http://192.168.88.16:4022/udp/239.12.22.6:10001
+#EXTINF:0  group-title=4K高清 type=mpeg dlna_extras=mpeg_ps_pal, CCTV-6电影（高清）
+http://192.168.88.16:4022/udp/239.12.22.7:10001
+#EXTINF:0  group-title=4K高清 type=mpeg dlna_extras=mpeg_ps_pal, CCTV-7国防军事（高清）
+http://192.168.88.16:4022/udp/239.12.22.28:10001
+#EXTINF:0  group-title=4K高清 type=mpeg dlna_extras=mpeg_ps_pal, CCTV-8电视剧（高清）
+http://192.168.88.16:4022/udp/239.12.22.8:10001
+#EXTINF:0  group-title=4K高清 type=mpeg dlna_extras=mpeg_ps_pal, CCTV-9纪录（高清）
+http://192.168.88.16:4022/udp/239.12.22.29:10001
+#EXTINF:0  group-title=4K高清 type=mpeg dlna_extras=mpeg_ps_pal, CCTV-10科教（高清）
+http://192.168.88.16:4022/udp/239.12.22.30:10001
+#EXTINF:0  group-title=4K高清 type=mpeg dlna_extras=mpeg_ps_pal, CCTV-11戏曲（高清）
+http://192.168.88.16:4022/udp/239.12.22.102:10001
+#EXTINF:0  group-title=4K高清 type=mpeg dlna_extras=mpeg_ps_pal, CCTV-12社会（高清）
+http://192.168.88.16:4022/udp/239.12.22.31:10001
+#EXTINF:0  group-title=4K高清 type=mpeg dlna_extras=mpeg_ps_pal, CCTV-13新闻（高清）
+http://192.168.88.16:4022/udp/239.12.22.114:10001
+#EXTINF:0  group-title=4K高清 type=mpeg dlna_extras=mpeg_ps_pal, CCTV-14少儿（高清）
+http://192.168.88.16:4022/udp/239.12.22.32:10001
+#EXTINF:0  group-title=4K高清 type=mpeg dlna_extras=mpeg_ps_pal, CCTV-15音乐（高清）
+http://192.168.88.16:4022/udp/239.12.22.103:10001
+#EXTINF:0  group-title=4K高清 type=mpeg dlna_extras=mpeg_ps_pal, CCTV-17农业农村（高清）
+http://192.168.88.16:4022/udp/239.12.22.101:10001
+#EXTINF:0  group-title=4K高清 type=mpeg dlna_extras=mpeg_ps_pal, CCTV-5+（高清）
+http://192.168.88.16:4022/udp/239.12.22.4:10001
+#EXTINF:0  group-title=4K高清 type=mpeg dlna_extras=mpeg_ps_pal, 广东体育（高清）
+http://192.168.88.16:4022/udp/239.12.22.47:10001
+#EXTINF:0  group-title=4K高清 type=mpeg dlna_extras=mpeg_ps_pal, 经济科教（高清）
+http://192.168.88.16:4022/udp/239.12.22.2:10001
+#EXTINF:0  group-title=4K高清 type=mpeg dlna_extras=mpeg_ps_pal, 深圳卫视（高清）
+http://192.168.88.16:4022/udp/239.12.22.9:10001
+#EXTINF:0  group-title=4K高清 type=mpeg dlna_extras=mpeg_ps_pal, 江苏卫视（高清）
+http://192.168.88.16:4022/udp/239.12.22.16:10001
+#EXTINF:0  group-title=4K高清 type=mpeg dlna_extras=mpeg_ps_pal, 安徽卫视（高清）
+http://192.168.88.16:4022/udp/239.12.22.21:10001
+#EXTINF:0  group-title=4K高清 type=mpeg dlna_extras=mpeg_ps_pal, 浙江卫视（高清）
+http://192.168.88.16:4022/udp/239.12.22.15:10001
+#EXTINF:0  group-title=4K高清 type=mpeg dlna_extras=mpeg_ps_pal, 天津卫视（高清）
+http://192.168.88.16:4022/udp/239.12.22.18:10001
+#EXTINF:0  group-title=4K高清 type=mpeg dlna_extras=mpeg_ps_pal, 辽宁卫视（高清）
+http://192.168.88.16:4022/udp/239.12.22.22:10001
+#EXTINF:0  group-title=4K高清 type=mpeg dlna_extras=mpeg_ps_pal, 湖南卫视（高清）
+http://192.168.88.16:4022/udp/239.12.22.14:10001
+#EXTINF:0  group-title=4K高清 type=mpeg dlna_extras=mpeg_ps_pal, 北京卫视（高清）
+http://192.168.88.16:4022/udp/239.12.22.13:10001
+#EXTINF:0  group-title=4K高清 type=mpeg dlna_extras=mpeg_ps_pal, 东方卫视（高清）
+http://192.168.88.16:4022/udp/239.12.22.12:10001
+#EXTINF:0  group-title=4K高清 type=mpeg dlna_extras=mpeg_ps_pal, 江西卫视（高清）
+http://192.168.88.16:4022/udp/239.12.22.67:10001
+#EXTINF:0  group-title=4K高清 type=mpeg dlna_extras=mpeg_ps_pal, 吉林卫视（高清）
+http://192.168.88.16:4022/udp/239.12.22.87:10001
+#EXTINF:0  group-title=4K高清 type=mpeg dlna_extras=mpeg_ps_pal, 重温经典（高清）
+http://192.168.88.16:4022/udp/239.12.22.148:10001
+#EXTINF:0  group-title=4K高清 type=mpeg dlna_extras=mpeg_ps_pal, 四川卫视（高清）
+http://192.168.88.16:4022/udp/239.12.22.24:10001
+#EXTINF:0  group-title=4K高清 type=mpeg dlna_extras=mpeg_ps_pal, 陕西卫视（高清）
+http://192.168.88.16:4022/udp/239.12.22.120:10001
+#EXTINF:0  group-title=4K高清 type=mpeg dlna_extras=mpeg_ps_pal, 湖北卫视（高清）
+http://192.168.88.16:4022/udp/239.12.22.20:10001
+#EXTINF:0  group-title=4K高清 type=mpeg dlna_extras=mpeg_ps_pal, 黑龙江卫视（高清）
+http://192.168.88.16:4022/udp/239.12.22.17:10001
+#EXTINF:0  group-title=4K高清 type=mpeg dlna_extras=mpeg_ps_pal, 重庆卫视（高清）
+http://192.168.88.16:4022/udp/239.12.22.25:10001
+#EXTINF:0  group-title=4K高清 type=mpeg dlna_extras=mpeg_ps_pal, 广西卫视（高清）
+http://192.168.88.16:4022/udp/239.12.22.99:10001
+#EXTINF:0  group-title=4K高清 type=mpeg dlna_extras=mpeg_ps_pal, 贵州卫视（高清）
+http://192.168.88.16:4022/udp/239.12.22.23:10001
+#EXTINF:0  group-title=4K高清 type=mpeg dlna_extras=mpeg_ps_pal, 卡酷少儿（高清）
+http://192.168.88.16:4022/udp/239.12.22.149:10001
+#EXTINF:0  group-title=4K高清 type=mpeg dlna_extras=mpeg_ps_pal, 东南卫视（高清）
+http://192.168.88.16:4022/udp/239.12.22.57:10001
+#EXTINF:0  group-title=4K高清 type=mpeg dlna_extras=mpeg_ps_pal, 河北卫视（高清）
+http://192.168.88.16:4022/udp/239.12.22.26:10001
+#EXTINF:0  group-title=4K高清 type=mpeg dlna_extras=mpeg_ps_pal, 北京纪实科教(高清)
+http://192.168.88.16:4022/udp/239.12.22.100:10001
+#EXTINF:0  group-title=4K高清 type=mpeg dlna_extras=mpeg_ps_pal, CCTV-16奥林匹克（高清）
+http://192.168.88.16:4022/udp/239.12.22.124:10001
+#EXTINF:0  group-title=4K高清 type=mpeg dlna_extras=mpeg_ps_pal, 宜和购物高清
+http://192.168.88.16:4022/udp/239.12.22.92:10001
+#EXTINF:0  group-title=4K高清 type=mpeg dlna_extras=mpeg_ps_pal, 甘肃卫视（高清）
+http://192.168.88.16:4022/udp/239.12.22.146:10001
+#EXTINF:0  group-title=4K高清 type=mpeg dlna_extras=mpeg_ps_pal, 广东4K超高清
+http://192.168.88.16:4022/udp/239.12.22.65:10001
+#EXTINF:0  group-title=4K高清 type=mpeg dlna_extras=mpeg_ps_pal, 欢笑剧场(4K)
+http://192.168.88.16:4022/udp/239.12.22.108:10001
+#EXTINF:0  group-title=4K高清 type=mpeg dlna_extras=mpeg_ps_pal, CCTV-16奥林匹克（4K）
+http://192.168.88.16:4022/udp/239.12.22.125:10001
+#EXTINF:0  group-title=4K高清 type=mpeg dlna_extras=mpeg_ps_pal, CGTN
+http://192.168.88.16:4022/udp/239.12.21.21:10001
+#EXTINF:0  group-title=4K高清 type=mpeg dlna_extras=mpeg_ps_pal, 嘉佳卡通（高清）
+http://192.168.88.16:4022/udp/239.12.22.141:10001
+#EXTINF:0  group-title=4K高清 type=mpeg dlna_extras=mpeg_ps_pal, 广东新闻（高清）
+http://192.168.88.16:4022/udp/239.12.22.136:10001
+#EXTINF:0  group-title=4K高清 type=mpeg dlna_extras=mpeg_ps_pal, 广东民生（高清）
+http://192.168.88.16:4022/udp/239.12.22.137:10001
+#EXTINF:0  group-title=4K高清 type=mpeg dlna_extras=mpeg_ps_pal, 广东影视（高清）
+http://192.168.88.16:4022/udp/239.12.22.140:10001
+#EXTINF:0  group-title=4K高清 type=mpeg dlna_extras=mpeg_ps_pal, 广东少儿（高清）
+http://192.168.88.16:4022/udp/239.12.22.139:10001
+#EXTINF:0  group-title=4K高清 type=mpeg dlna_extras=mpeg_ps_pal, 岭南戏曲（高清）
+http://192.168.88.16:4022/udp/239.12.22.142:10001
+#EXTINF:0  group-title=4K高清 type=mpeg dlna_extras=mpeg_ps_pal, 大湾区卫视（高清）
+http://192.168.88.16:4022/udp/239.12.22.138:10001
+#EXTINF:0  group-title=4K高清 type=mpeg dlna_extras=mpeg_ps_pal, 河南卫视（高清）
+http://192.168.88.16:4022/udp/239.12.22.64:10001
+#EXTINF:0  group-title=4K高清 type=mpeg dlna_extras=mpeg_ps_pal, 新视觉（高清特色）
+http://192.168.88.16:4022/udp/239.12.22.33:10001
+#EXTINF:0  group-title=4K高清 type=mpeg dlna_extras=mpeg_ps_pal, CHC动作电影（高清特色）
+http://192.168.88.16:4022/udp/239.12.22.70:10001
+#EXTINF:0  group-title=4K高清 type=mpeg dlna_extras=mpeg_ps_pal, CHC家庭影院（高清特色）
+http://192.168.88.16:4022/udp/239.12.22.69:10001
+#EXTINF:0  group-title=4K高清 type=mpeg dlna_extras=mpeg_ps_pal, 都市剧场高清
+http://192.168.88.16:4022/udp/239.12.22.59:10001
+#EXTINF:0  group-title=4K高清 type=mpeg dlna_extras=mpeg_ps_pal, 游戏风云（高清特色）
+http://192.168.88.16:4022/udp/239.12.22.62:10001
+#EXTINF:0  group-title=4K高清 type=mpeg dlna_extras=mpeg_ps_pal, 东方财经（高清特色）
+http://192.168.88.16:4022/udp/239.12.22.143:10001
+#EXTINF:0  group-title=4K高清 type=mpeg dlna_extras=mpeg_ps_pal, 金色学堂（高清特色）
+http://192.168.88.16:4022/udp/239.12.22.144:10001
+#EXTINF:0  group-title=4K高清 type=mpeg dlna_extras=mpeg_ps_pal, 生活时尚高清
+http://192.168.88.16:4022/udp/239.12.22.58:10001
+#EXTINF:0  group-title=4K高清 type=mpeg dlna_extras=mpeg_ps_pal, 动漫秀场高清
+http://192.168.88.16:4022/udp/239.12.22.61:10001
+#EXTINF:0  group-title=4K高清 type=mpeg dlna_extras=mpeg_ps_pal, 魅力足球（高清特色）
+http://192.168.88.16:4022/udp/239.12.22.37:10001
+#EXTINF:0  group-title=4K高清 type=mpeg dlna_extras=mpeg_ps_pal, 劲爆体育（高清特色）
+http://192.168.88.16:4022/udp/239.12.22.34:10001
+#EXTINF:0  group-title=4K高清 type=mpeg dlna_extras=mpeg_ps_pal, 快乐垂钓（高清特色）
+http://192.168.88.16:4022/udp/239.12.22.35:10001
+#EXTINF:0  group-title=4K高清 type=mpeg dlna_extras=mpeg_ps_pal, 乐游（高清特色）
+http://192.168.88.16:4022/udp/239.12.22.36:10001
+#EXTINF:0  group-title=4K高清 type=mpeg dlna_extras=mpeg_ps_pal, 梨园（高清特色）
+http://192.168.88.16:4022/udp/239.12.22.133:10001
+#EXTINF:0  group-title=4K高清 type=mpeg dlna_extras=mpeg_ps_pal, 精彩影视（高清特色）
+http://192.168.88.16:4022/udp/239.12.22.82:10001
+#EXTINF:0  group-title=4K高清 type=mpeg dlna_extras=mpeg_ps_pal, 武术世界（高清特色）
+http://192.168.88.16:4022/udp/239.12.22.134:10001
+#EXTINF:0  group-title=4K高清 type=mpeg dlna_extras=mpeg_ps_pal, 中华美食（高清特色）
+http://192.168.88.16:4022/udp/239.12.22.115:10001
+#EXTINF:0  group-title=4K高清 type=mpeg dlna_extras=mpeg_ps_pal, 文物宝库（高清特色）
+http://192.168.88.16:4022/udp/239.12.22.135:10001
+#EXTINF:0  group-title=粤港澳 type=mpeg dlna_extras=mpeg_ps_pal, 广东卫视（高清）
+http://192.168.88.16:4022/udp/239.12.22.1:10001
+#EXTINF:0  group-title=粤港澳 type=mpeg dlna_extras=mpeg_ps_pal, 惠州一套（高清）
+http://192.168.88.16:4022/udp/239.12.38.203:10001
+#EXTINF:0  group-title=粤港澳 type=mpeg dlna_extras=mpeg_ps_pal, 惠州二套（高清）
+http://192.168.88.16:4022/udp/239.12.38.204:10001
+#EXTINF:0  group-title=粤港澳 type=mpeg dlna_extras=mpeg_ps_pal, 惠东台（高清）
+http://192.168.88.16:4022/udp/239.12.38.209:10001
+#EXTINF:0  group-title=粤港澳 type=mpeg dlna_extras=mpeg_ps_pal, 翡翠台
+http://192.168.88.16:4022/udp/239.12.22.121:10001
+#EXTINF:0  group-title=粤港澳 type=mpeg dlna_extras=mpeg_ps_pal, 明珠台
+http://192.168.88.16:4022/udp/239.12.22.122:10001
+#EXTINF:0  group-title=粤港澳 type=mpeg dlna_extras=mpeg_ps_pal, 凤凰中文
+http://192.168.88.16:4022/udp/239.12.21.65:10001
+#EXTINF:0  group-title=粤港澳 type=mpeg dlna_extras=mpeg_ps_pal, 澳亚卫视
+http://192.168.88.16:4022/udp/239.12.21.76:10001
+#EXTINF:0  group-title=粤港澳 type=mpeg dlna_extras=mpeg_ps_pal, 澳视澳门（高清）
+http://192.168.88.16:4022/udp/239.12.22.76:10001
+#EXTINF:0  group-title=粤港澳 type=mpeg dlna_extras=mpeg_ps_pal, 广东珠江（高清）
+http://192.168.88.16:4022/udp/239.12.22.84:10001
+#EXTINF:0  group-title=粤港澳 type=mpeg dlna_extras=mpeg_ps_pal, 广东体育（高清）
+http://192.168.88.16:4022/udp/239.12.22.47:10001
+#EXTINF:0  group-title=粤港澳 type=mpeg dlna_extras=mpeg_ps_pal, 经济科教（高清）
+http://192.168.88.16:4022/udp/239.12.22.2:10001
+#EXTINF:0  group-title=粤港澳 type=mpeg dlna_extras=mpeg_ps_pal, 广东新闻（高清）
+http://192.168.88.16:4022/udp/239.12.22.136:10001
+#EXTINF:0  group-title=粤港澳 type=mpeg dlna_extras=mpeg_ps_pal, 广东民生（高清）
+http://192.168.88.16:4022/udp/239.12.22.137:10001
+#EXTINF:0  group-title=粤港澳 type=mpeg dlna_extras=mpeg_ps_pal, 广东影视（高清）
+http://192.168.88.16:4022/udp/239.12.22.140:10001
+#EXTINF:0  group-title=粤港澳 type=mpeg dlna_extras=mpeg_ps_pal, 广东少儿（高清）
+http://192.168.88.16:4022/udp/239.12.22.139:10001
+#EXTINF:0  group-title=粤港澳 type=mpeg dlna_extras=mpeg_ps_pal, 岭南戏曲（高清）
+http://192.168.88.16:4022/udp/239.12.22.142:10001
+#EXTINF:0  group-title=粤港澳 type=mpeg dlna_extras=mpeg_ps_pal, 大湾区卫视（高清）
+http://192.168.88.16:4022/udp/239.12.22.138:10001
+#EXTINF:0  group-title=粤港澳 type=mpeg dlna_extras=mpeg_ps_pal, 新疆卫视
+http://192.168.88.16:4022/udp/239.12.21.43:10001
+#EXTINF:0  group-title=粤港澳 type=mpeg dlna_extras=mpeg_ps_pal, 西藏卫视
+http://192.168.88.16:4022/udp/239.12.21.59:10001
+#EXTINF:0  group-title=央视 type=mpeg dlna_extras=mpeg_ps_pal, CCTV-1综合（高清）
+http://192.168.88.16:4022/udp/239.12.22.3:10001
+#EXTINF:0  group-title=央视 type=mpeg dlna_extras=mpeg_ps_pal, 广东卫视（高清）
+http://192.168.88.16:4022/udp/239.12.22.1:10001
+#EXTINF:0  group-title=央视 type=mpeg dlna_extras=mpeg_ps_pal, CCTV-2财经（高清）
+http://192.168.88.16:4022/udp/239.12.22.27:10001
+#EXTINF:0  group-title=央视 type=mpeg dlna_extras=mpeg_ps_pal, CCTV-3综艺（高清）
+http://192.168.88.16:4022/udp/239.12.22.5:10001
+#EXTINF:0  group-title=央视 type=mpeg dlna_extras=mpeg_ps_pal, CCTV-4国际（高清）
+http://192.168.88.16:4022/udp/239.12.22.104:10001
+#EXTINF:0  group-title=央视 type=mpeg dlna_extras=mpeg_ps_pal, CCTV-5体育（高清）
+http://192.168.88.16:4022/udp/239.12.22.6:10001
+#EXTINF:0  group-title=央视 type=mpeg dlna_extras=mpeg_ps_pal, CCTV-6电影（高清）
+http://192.168.88.16:4022/udp/239.12.22.7:10001
+#EXTINF:0  group-title=央视 type=mpeg dlna_extras=mpeg_ps_pal, CCTV-7国防军事（高清）
+http://192.168.88.16:4022/udp/239.12.22.28:10001
+#EXTINF:0  group-title=央视 type=mpeg dlna_extras=mpeg_ps_pal, CCTV-8电视剧（高清）
+http://192.168.88.16:4022/udp/239.12.22.8:10001
+#EXTINF:0  group-title=央视 type=mpeg dlna_extras=mpeg_ps_pal, CCTV-9纪录（高清）
+http://192.168.88.16:4022/udp/239.12.22.29:10001
+#EXTINF:0  group-title=央视 type=mpeg dlna_extras=mpeg_ps_pal, CCTV-10科教（高清）
+http://192.168.88.16:4022/udp/239.12.22.30:10001
+#EXTINF:0  group-title=央视 type=mpeg dlna_extras=mpeg_ps_pal, CCTV-11戏曲（高清）
+http://192.168.88.16:4022/udp/239.12.22.102:10001
+#EXTINF:0  group-title=央视 type=mpeg dlna_extras=mpeg_ps_pal, CCTV-12社会（高清）
+http://192.168.88.16:4022/udp/239.12.22.31:10001
+#EXTINF:0  group-title=央视 type=mpeg dlna_extras=mpeg_ps_pal, CCTV-13新闻（高清）
+http://192.168.88.16:4022/udp/239.12.22.114:10001
+#EXTINF:0  group-title=央视 type=mpeg dlna_extras=mpeg_ps_pal, CCTV-14少儿（高清）
+http://192.168.88.16:4022/udp/239.12.22.32:10001
+#EXTINF:0  group-title=央视 type=mpeg dlna_extras=mpeg_ps_pal, CCTV-15音乐（高清）
+http://192.168.88.16:4022/udp/239.12.22.103:10001
+#EXTINF:0  group-title=央视 type=mpeg dlna_extras=mpeg_ps_pal, CCTV-17农业农村（高清）
+http://192.168.88.16:4022/udp/239.12.22.101:10001
+#EXTINF:0  group-title=央视 type=mpeg dlna_extras=mpeg_ps_pal, CCTV-5+（高清）
+http://192.168.88.16:4022/udp/239.12.22.4:10001
+#EXTINF:0  group-title=央视 type=mpeg dlna_extras=mpeg_ps_pal, CCTV-16奥林匹克（高清）
+http://192.168.88.16:4022/udp/239.12.22.124:10001
+#EXTINF:0  group-title=央视 type=mpeg dlna_extras=mpeg_ps_pal, CCTV-16奥林匹克（4K）
+http://192.168.88.16:4022/udp/239.12.22.125:10001
+#EXTINF:0  group-title=卫视 type=mpeg dlna_extras=mpeg_ps_pal, 深圳卫视（高清）
+http://192.168.88.16:4022/udp/239.12.22.9:10001
+#EXTINF:0  group-title=卫视 type=mpeg dlna_extras=mpeg_ps_pal, 江苏卫视（高清）
+http://192.168.88.16:4022/udp/239.12.22.16:10001
+#EXTINF:0  group-title=卫视 type=mpeg dlna_extras=mpeg_ps_pal, 安徽卫视（高清）
+http://192.168.88.16:4022/udp/239.12.22.21:10001
+#EXTINF:0  group-title=卫视 type=mpeg dlna_extras=mpeg_ps_pal, 浙江卫视（高清）
+http://192.168.88.16:4022/udp/239.12.22.15:10001
+#EXTINF:0  group-title=卫视 type=mpeg dlna_extras=mpeg_ps_pal, 天津卫视（高清）
+http://192.168.88.16:4022/udp/239.12.22.18:10001
+#EXTINF:0  group-title=卫视 type=mpeg dlna_extras=mpeg_ps_pal, 辽宁卫视（高清）
+http://192.168.88.16:4022/udp/239.12.22.22:10001
+#EXTINF:0  group-title=卫视 type=mpeg dlna_extras=mpeg_ps_pal, 湖南卫视（高清）
+http://192.168.88.16:4022/udp/239.12.22.14:10001
+#EXTINF:0  group-title=卫视 type=mpeg dlna_extras=mpeg_ps_pal, 北京卫视（高清）
+http://192.168.88.16:4022/udp/239.12.22.13:10001
+#EXTINF:0  group-title=卫视 type=mpeg dlna_extras=mpeg_ps_pal, 东方卫视（高清）
+http://192.168.88.16:4022/udp/239.12.22.12:10001
+#EXTINF:0  group-title=卫视 type=mpeg dlna_extras=mpeg_ps_pal, 江西卫视（高清）
+http://192.168.88.16:4022/udp/239.12.22.67:10001
+#EXTINF:0  group-title=卫视 type=mpeg dlna_extras=mpeg_ps_pal, 吉林卫视（高清）
+http://192.168.88.16:4022/udp/239.12.22.87:10001
+#EXTINF:0  group-title=卫视 type=mpeg dlna_extras=mpeg_ps_pal, 四川卫视（高清）
+http://192.168.88.16:4022/udp/239.12.22.24:10001
+#EXTINF:0  group-title=卫视 type=mpeg dlna_extras=mpeg_ps_pal, 内蒙古卫视
+http://192.168.88.16:4022/udp/239.12.21.55:10001
+#EXTINF:0  group-title=卫视 type=mpeg dlna_extras=mpeg_ps_pal, 陕西卫视（高清）
+http://192.168.88.16:4022/udp/239.12.22.120:10001
+#EXTINF:0  group-title=卫视 type=mpeg dlna_extras=mpeg_ps_pal, 湖北卫视（高清）
+http://192.168.88.16:4022/udp/239.12.22.20:10001
+#EXTINF:0  group-title=卫视 type=mpeg dlna_extras=mpeg_ps_pal, 黑龙江卫视（高清）
+http://192.168.88.16:4022/udp/239.12.22.17:10001
+#EXTINF:0  group-title=卫视 type=mpeg dlna_extras=mpeg_ps_pal, 重庆卫视（高清）
+http://192.168.88.16:4022/udp/239.12.22.25:10001
+#EXTINF:0  group-title=卫视 type=mpeg dlna_extras=mpeg_ps_pal, 青海卫视
+http://192.168.88.16:4022/udp/239.12.21.57:10001
+#EXTINF:0  group-title=卫视 type=mpeg dlna_extras=mpeg_ps_pal, 广西卫视（高清）
+http://192.168.88.16:4022/udp/239.12.22.99:10001
+#EXTINF:0  group-title=卫视 type=mpeg dlna_extras=mpeg_ps_pal, 贵州卫视（高清）
+http://192.168.88.16:4022/udp/239.12.22.23:10001
+#EXTINF:0  group-title=卫视 type=mpeg dlna_extras=mpeg_ps_pal, 东南卫视（高清）
+http://192.168.88.16:4022/udp/239.12.22.57:10001
+#EXTINF:0  group-title=卫视 type=mpeg dlna_extras=mpeg_ps_pal, 河北卫视（高清）
+http://192.168.88.16:4022/udp/239.12.22.26:10001
+#EXTINF:0  group-title=卫视 type=mpeg dlna_extras=mpeg_ps_pal, 山东卫视（高清）
+http://192.168.88.16:4022/udp/239.12.22.19:10001
+#EXTINF:0  group-title=卫视 type=mpeg dlna_extras=mpeg_ps_pal, 甘肃卫视（高清）
+http://192.168.88.16:4022/udp/239.12.22.146:10001
+#EXTINF:0  group-title=卫视 type=mpeg dlna_extras=mpeg_ps_pal, 山西卫视
+http://192.168.88.16:4022/udp/239.12.21.50:10001
+#EXTINF:0  group-title=卫视 type=mpeg dlna_extras=mpeg_ps_pal, 西藏卫视
+http://192.168.88.16:4022/udp/239.12.21.59:10001
+#EXTINF:0  group-title=卫视 type=mpeg dlna_extras=mpeg_ps_pal, 兵团卫视
+http://192.168.88.16:4022/udp/239.12.21.46:10001
+#EXTINF:0  group-title=卫视 type=mpeg dlna_extras=mpeg_ps_pal, 中央教育-1
+http://192.168.88.16:4022/udp/239.12.21.19:10001
+#EXTINF:0  group-title=卫视 type=mpeg dlna_extras=mpeg_ps_pal, 江苏卫视
+http://192.168.88.16:4022/udp/239.12.21.52:10001
+#EXTINF:0  group-title=卫视 type=mpeg dlna_extras=mpeg_ps_pal, 浙江卫视
+http://192.168.88.16:4022/udp/239.12.21.51:10001
+#EXTINF:0  group-title=卫视 type=mpeg dlna_extras=mpeg_ps_pal, 湖南卫视
+http://192.168.88.16:4022/udp/239.12.21.26:10001
+#EXTINF:0  group-title=卫视 type=mpeg dlna_extras=mpeg_ps_pal, 云南卫视
+http://192.168.88.16:4022/udp/239.12.21.34:10001
+#EXTINF:0  group-title=卫视 type=mpeg dlna_extras=mpeg_ps_pal, 河南卫视（高清）
+http://192.168.88.16:4022/udp/239.12.22.64:10001
+#EXTINF:0  group-title=卫视 type=mpeg dlna_extras=mpeg_ps_pal, 宁夏卫视
+http://192.168.88.16:4022/udp/239.12.21.56:10001
+#EXTINF:0  group-title=卫视 type=mpeg dlna_extras=mpeg_ps_pal, 延边卫视
+http://192.168.88.16:4022/udp/239.12.21.157:10001
+#EXTINF:0  group-title=影视 type=mpeg dlna_extras=mpeg_ps_pal, CCTV-6电影（高清）
+http://192.168.88.16:4022/udp/239.12.22.7:10001
+#EXTINF:0  group-title=影视 type=mpeg dlna_extras=mpeg_ps_pal, CCTV-8电视剧（高清）
+http://192.168.88.16:4022/udp/239.12.22.8:10001
+#EXTINF:0  group-title=影视 type=mpeg dlna_extras=mpeg_ps_pal, 广东影视（高清）
+http://192.168.88.16:4022/udp/239.12.22.140:10001
+#EXTINF:0  group-title=影视 type=mpeg dlna_extras=mpeg_ps_pal, 岭南戏曲（高清）
+http://192.168.88.16:4022/udp/239.12.22.142:10001
+#EXTINF:0  group-title=影视 type=mpeg dlna_extras=mpeg_ps_pal, 新视觉（高清特色）
+http://192.168.88.16:4022/udp/239.12.22.33:10001
+#EXTINF:0  group-title=影视 type=mpeg dlna_extras=mpeg_ps_pal, CHC动作电影（高清特色）
+http://192.168.88.16:4022/udp/239.12.22.70:10001
+#EXTINF:0  group-title=影视 type=mpeg dlna_extras=mpeg_ps_pal, CHC家庭影院（高清特色）
+http://192.168.88.16:4022/udp/239.12.22.69:10001
+#EXTINF:0  group-title=影视 type=mpeg dlna_extras=mpeg_ps_pal, 都市剧场高清
+http://192.168.88.16:4022/udp/239.12.22.59:10001
+#EXTINF:0  group-title=影视 type=mpeg dlna_extras=mpeg_ps_pal, 游戏风云（高清特色）
+http://192.168.88.16:4022/udp/239.12.22.62:10001
+#EXTINF:0  group-title=体育 type=mpeg dlna_extras=mpeg_ps_pal, CCTV-5体育（高清）
+http://192.168.88.16:4022/udp/239.12.22.6:10001
+#EXTINF:0  group-title=体育 type=mpeg dlna_extras=mpeg_ps_pal, CCTV-5+（高清）
+http://192.168.88.16:4022/udp/239.12.22.4:10001
+#EXTINF:0  group-title=体育 type=mpeg dlna_extras=mpeg_ps_pal, 广东体育（高清）
+http://192.168.88.16:4022/udp/239.12.22.47:10001
+#EXTINF:0  group-title=体育 type=mpeg dlna_extras=mpeg_ps_pal, 北京纪实科教(高清)
+http://192.168.88.16:4022/udp/239.12.22.100:10001
+#EXTINF:0  group-title=体育 type=mpeg dlna_extras=mpeg_ps_pal, 劲爆体育（高清特色）
+http://192.168.88.16:4022/udp/239.12.22.34:10001
+#EXTINF:0  group-title=体育 type=mpeg dlna_extras=mpeg_ps_pal, 快乐垂钓（高清特色）
+http://192.168.88.16:4022/udp/239.12.22.35:10001
+#EXTINF:0  group-title=体育 type=mpeg dlna_extras=mpeg_ps_pal, 乐游（高清特色）
+http://192.168.88.16:4022/udp/239.12.22.36:10001
+#EXTINF:0  group-title=体育 type=mpeg dlna_extras=mpeg_ps_pal, 中华美食（高清特色）
+http://192.168.88.16:4022/udp/239.12.22.115:10001
+#EXTINF:0  group-title=体育 type=mpeg dlna_extras=mpeg_ps_pal, 天元围棋（特色）
+http://192.168.88.16:4022/udp/239.12.21.111:10001
+#EXTINF:0  group-title=体育 type=mpeg dlna_extras=mpeg_ps_pal, 先锋乒羽（特色）
+http://192.168.88.16:4022/udp/239.12.21.117:10001
+#EXTINF:0  group-title=少儿 type=mpeg dlna_extras=mpeg_ps_pal, CCTV-14少儿（高清）
+http://192.168.88.16:4022/udp/239.12.22.32:10001
+#EXTINF:0  group-title=少儿 type=mpeg dlna_extras=mpeg_ps_pal, 优漫卡通
+http://192.168.88.16:4022/udp/239.12.21.60:10001
+#EXTINF:0  group-title=少儿 type=mpeg dlna_extras=mpeg_ps_pal, 卡酷少儿（高清）
+http://192.168.88.16:4022/udp/239.12.22.149:10001
+#EXTINF:0  group-title=少儿 type=mpeg dlna_extras=mpeg_ps_pal, 金鹰卡通（高清）
+http://192.168.88.16:4022/udp/239.12.22.117:10001
+#EXTINF:0  group-title=少儿 type=mpeg dlna_extras=mpeg_ps_pal, 嘉佳卡通（高清）
+http://192.168.88.16:4022/udp/239.12.22.141:10001
+#EXTINF:0  group-title=少儿 type=mpeg dlna_extras=mpeg_ps_pal, 大湾区卫视（高清）
+http://192.168.88.16:4022/udp/239.12.22.138:10001
+#EXTINF:0  group-title=少儿 type=mpeg dlna_extras=mpeg_ps_pal, 魅力足球（高清特色）
+http://192.168.88.16:4022/udp/239.12.22.37:10001
+#EXTINF:0  group-title=少儿 type=mpeg dlna_extras=mpeg_ps_pal, 新动漫（特色）
+http://192.168.88.16:4022/udp/239.12.21.114:10001
+#EXTINF:0  group-title=其他 type=mpeg dlna_extras=mpeg_ps_pal, 优购物
+http://192.168.88.16:4022/udp/239.12.21.53:10001
+#EXTINF:0  group-title=其他 type=mpeg dlna_extras=mpeg_ps_pal, 央广购物（高清）
+http://192.168.88.16:4022/udp/239.12.22.116:10001
+#EXTINF:0  group-title=其他 type=mpeg dlna_extras=mpeg_ps_pal, 天天购物
+http://192.168.88.16:4022/udp/239.13.38.41:10001
+#EXTINF:0  group-title=其他 type=mpeg dlna_extras=mpeg_ps_pal, 南方购物（高清）
+http://192.168.88.16:4022/udp/239.12.22.93:10001
+#EXTINF:0  group-title=其他 type=mpeg dlna_extras=mpeg_ps_pal, 宜和购物高清
+http://192.168.88.16:4022/udp/239.12.22.92:10001
+#EXTINF:0  group-title=其他 type=mpeg dlna_extras=mpeg_ps_pal, 快乐购物高清
+http://192.168.88.16:4022/udp/239.12.22.80:10001
+#EXTINF:0  group-title=其他 type=mpeg dlna_extras=mpeg_ps_pal, 央广购物
+http://192.168.88.16:4022/udp/239.12.21.156:10001
+#EXTINF:0  group-title=其他 type=mpeg dlna_extras=mpeg_ps_pal, CCTV超高清（4K）
+http://192.168.88.16:4022/udp/239.12.22.66:10001
+#EXTINF:0  group-title=其他 type=mpeg dlna_extras=mpeg_ps_pal, 中国天气（高清）
+http://192.168.88.16:4022/udp/239.12.22.150:10001
+#EXTINF:0  group-title=其他 type=mpeg dlna_extras=mpeg_ps_pal, CHC影迷电影（高清特色）
+http://192.168.88.16:4022/udp/239.12.22.11:10001
+#EXTINF:0  group-title=其他 type=mpeg dlna_extras=mpeg_ps_pal, CHC家庭影院（特色）
+http://192.168.88.16:4022/udp/239.12.21.115:10001
+#EXTINF:0  group-title=其他 type=mpeg dlna_extras=mpeg_ps_pal, CHC动作电影（特色）
+http://192.168.88.16:4022/udp/239.12.21.116:10001
+#EXTINF:0  group-title=音频广播 type=mpeg dlna_extras=mpeg_ps_pal, 股市之声
+http://192.168.88.16:4022/udp/239.12.23.15:10001
+#EXTINF:0  group-title=音频广播 type=mpeg dlna_extras=mpeg_ps_pal, 南方生活广播
+http://192.168.88.16:4022/udp/239.12.23.16:10001
+#EXTINF:0  group-title=音频广播 type=mpeg dlna_extras=mpeg_ps_pal, 珠江之声
+http://192.168.88.16:4022/udp/239.12.23.19:10001
+#EXTINF:0  group-title=音频广播 type=mpeg dlna_extras=mpeg_ps_pal, 新闻频道
+http://192.168.88.16:4022/udp/239.12.23.11:10001
+#EXTINF:0  group-title=音频广播 type=mpeg dlna_extras=mpeg_ps_pal, 城市之声
+http://192.168.88.16:4022/udp/239.12.23.18:10001
+#EXTINF:0  group-title=音频广播 type=mpeg dlna_extras=mpeg_ps_pal, 珠江经济台
+http://192.168.88.16:4022/udp/239.12.23.14:10001
+#EXTINF:0  group-title=音频广播 type=mpeg dlna_extras=mpeg_ps_pal, 音乐之声
+http://192.168.88.16:4022/udp/239.12.23.12:10001
+#EXTINF:0  group-title=音频广播 type=mpeg dlna_extras=mpeg_ps_pal, 交通之声
+http://192.168.88.16:4022/udp/239.12.23.13:10001
+#EXTINF:0  group-title=音频广播 type=mpeg dlna_extras=mpeg_ps_pal, 惠州新闻综合台
+http://192.168.88.16:4022/udp/239.13.38.111:10001
+#EXTINF:0  group-title=音频广播 type=mpeg dlna_extras=mpeg_ps_pal, 惠州环保交通台
+http://192.168.88.16:4022/udp/239.13.38.112:10001
+#EXTINF:0  group-title=音频广播 type=mpeg dlna_extras=mpeg_ps_pal, 惠州音乐台
+http://192.168.88.16:4022/udp/239.13.38.113:10001
+#EXTINF:0  group-title=音频广播 type=mpeg dlna_extras=mpeg_ps_pal, 惠东电台
+http://192.168.88.16:4022/udp/239.13.38.125:10001
